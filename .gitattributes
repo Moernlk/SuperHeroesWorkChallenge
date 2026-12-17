@@ -1,0 +1,3 @@
+* text=auto
+record-shop/target/** linguist-vendored
+record-shop/build/** linguist-vendored
